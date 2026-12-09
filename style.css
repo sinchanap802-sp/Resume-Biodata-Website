@@ -1,0 +1,383 @@
+/* GENERAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    color: #263238;
+    line-height: 1.7;
+}
+
+/* HEADER */
+header {
+    background: #172554;
+    color: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #fbbf24;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #fbbf24;
+}
+
+/* HOME PAGE */
+.hero {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    background: linear-gradient(120deg, #172554, #2563eb);
+    color: white;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.welcome {
+    color: #fbbf24;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: #fbbf24;
+}
+
+.hero h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.hero-content > p:not(.welcome) {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    background: #fbbf24;
+    color: #172554;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: #172554;
+}
+
+/* ABOUT SECTION */
+.about {
+    padding: 55px 8%;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 30px;
+    color: #172554;
+    margin-bottom: 30px;
+}
+
+.about-cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    width: 320px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card h3 {
+    color: #1d4ed8;
+    margin-bottom: 12px;
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #1d4ed8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* DOCUMENT PAGES */
+.document {
+    max-width: 950px;
+    margin: 40px auto;
+    padding: 40px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.document-heading {
+    text-align: center;
+    border-bottom: 3px solid #1d4ed8;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+
+.document-heading h1 {
+    color: #172554;
+    font-size: 34px;
+}
+
+.document-heading p {
+    color: #64748b;
+    font-size: 17px;
+}
+
+/* RESUME SECTIONS */
+.resume-section {
+    margin-bottom: 30px;
+}
+
+.resume-section h2 {
+    color: #1d4ed8;
+    border-bottom: 2px solid #dbeafe;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+.resume-section h3 {
+    color: #172554;
+    margin-top: 12px;
+}
+
+.resume-section p,
+.resume-section li {
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.resume-section ul {
+    padding-left: 25px;
+}
+
+/* EDUCATION TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #cbd5e1;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background: #172554;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #eff6ff;
+}
+
+/* BIO-DATA */
+.detail {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    gap: 15px;
+    padding: 12px 5px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.detail span {
+    color: #64748b;
+    font-weight: bold;
+}
+
+.detail strong {
+    color: #263238;
+    overflow-wrap: anywhere;
+}
+
+.signature {
+    margin-top: 25px;
+    line-height: 2;
+}
+
+/* PRINT BUTTON */
+.print-btn {
+    margin-top: 18px;
+    padding: 12px 22px;
+    background: #1d4ed8;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.print-btn:hover {
+    background: #172554;
+}
+
+/* BACK BUTTON */
+.back-btn {
+    display: inline-block;
+    background: #172554;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.back-btn:hover {
+    background: #1d4ed8;
+}
+
+/* FOOTER */
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 650px) {
+
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 55px 7%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero h2 {
+        font-size: 20px;
+    }
+
+    .document {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    .document-heading h1 {
+        font-size: 27px;
+    }
+
+    .detail {
+        grid-template-columns: 1fr;
+        gap: 2px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 7px;
+    }
+}
+
+/* PRINT SETTINGS */
+@media print {
+
+    header,
+    footer,
+    .print-btn,
+    .back-btn {
+        display: none !important;
+    }
+
+    body {
+        background: white;
+        color: black;
+    }
+
+    .document {
+        margin: 0;
+        padding: 10px;
+        box-shadow: none;
+        max-width: 100%;
+    }
+
+    .resume-section {
+        break-inside: avoid;
+    }
+}
